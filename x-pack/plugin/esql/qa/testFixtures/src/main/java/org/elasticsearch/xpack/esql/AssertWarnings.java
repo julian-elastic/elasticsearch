@@ -13,6 +13,7 @@ import java.util.regex.Pattern;
 
 import static org.elasticsearch.test.ListMatcher.matchesList;
 import static org.elasticsearch.test.MapMatcher.assertMap;
+import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 
 /**
